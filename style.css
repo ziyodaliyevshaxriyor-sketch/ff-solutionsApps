@@ -1,0 +1,39 @@
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #ffffff;
+}
+
+.hero {
+    position: relative;
+    width: 100%;
+}
+
+.hero-img {
+    width: 100%;
+    display: block;
+}
+
+.overlay {
+    position: absolute;
+    top: 40%;
+    left: 10%;
+    color: white;
+    text-shadow: 0 0 10px black;
+}
+
+h1 {
+    font-size: 50px;
+    margin: 0;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    background: #007bff;
+    padding: 12px 20px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
